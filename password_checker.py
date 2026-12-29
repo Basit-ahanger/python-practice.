@@ -1,10 +1,3 @@
-git init
-git add 
-git commit -m "Add constants lookup"
-git push
-
-
-
 
 attempts = 0
 while attempts < 3:
