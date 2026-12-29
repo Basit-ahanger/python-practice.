@@ -1,3 +1,3 @@
 Basic practice sessions of python.
-\Kinematics.py
+\kinematics.py
 \zero_check.py
